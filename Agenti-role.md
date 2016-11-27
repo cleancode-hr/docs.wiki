@@ -4,7 +4,7 @@
   - ne vidi ništa drugo
   - ne može mijenjati lokacije
 
-##PROBA
+##PROBNI AGENT
   - vidi samo svoje klijente
   - vidi samo svoje potražnje
   - vidi samo svoje ponude
@@ -49,3 +49,4 @@
 
 ##MODERATOR LOKACIJA (posebna dozvola koja se može dati bilo kojem korisniku)
   - može mijenjati lokacije
+
