@@ -2,6 +2,7 @@
   - vidi samo svoje klijente
   - vidi samo svoje ponude
   - ne vidi ništa drugo
+  - ne može mijenjati lokacije
 
 ##PROBA
   - vidi samo svoje klijente
@@ -10,6 +11,7 @@
   - vidi samo svoje naloge
   - ne može zaključavati ponude
   - ne može zaključavati potražnje
+  - ne može mijenjati lokacije
 
 ##JUNIOR
   - vidi samo svoje klijente
@@ -23,7 +25,8 @@
   - ne može zaključavati ponude
   - vidi samo svoje naloge
   - ne može mijenjati agenta na nalozima
-  
+  - ne može mijenjati lokacije
+
 ##SENIOR
   - vidi sve klijente
   - vidi sve ponude
@@ -33,7 +36,16 @@
   - može mijenjati agenta na nalozima
   - može zaključavati ponude
   - može zaključavati potražnje
+  - ne može mijenjati lokacije
   
 ##MANAGER
   - vidi sve naloge
   - vidi izvještaje
+  - ne može mijenjati lokacije
+
+##ADMINISTRATOR KOMPANIJE
+  - može mijenjati lokacije
+  - može administrirati korisnike
+
+##MODERATOR LOKACIJA (posebna dozvola koja se može dati bilo kojem korisniku)
+  - može mijenjati lokacije
