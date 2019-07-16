@@ -22,7 +22,7 @@
   - vidi sve ponude
   - vidi samo svoje klijente na ponudama
   - može mijenjati samo svoje ponude
-  - ne može zaključavati ponude
+  - ne može predugovarati i zaključavati ponude
   - vidi samo svoje naloge
   - ne može mijenjati agenta na nalozima
   - ne može mijenjati lokacije
@@ -34,7 +34,7 @@
   - vidi svoj naloge i naloge sebi podređenih
   - može otvarati naloge
   - može mijenjati agenta na nalozima
-  - može zaključavati ponude
+  - može predugovarati ponude
   - može zaključavati potražnje
   - ne može mijenjati lokacije
   
@@ -42,6 +42,7 @@
   - vidi sve naloge
   - vidi izvještaje
   - ne može mijenjati lokacije
+  - može zaklučavati ponude
 
 ##ADMINISTRATOR KOMPANIJE
   - može mijenjati lokacije
